@@ -14,3 +14,4 @@ If you want to join in, you need to:
 4. Attempt to reproduce the same analyses in R (or whatever is your preferred stats package).
 5. Turn up at the meeting on Tuesday lunchtime, where we will discuss any problems that have arisen.
 
+To make life easy, I have converted the tutorial dataset into a [tab-delimited text file](https://github.com/MixedModels/LearningMLwinN/blob/master/tutorial.txt) that can be easily read into R
