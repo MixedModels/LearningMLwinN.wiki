@@ -2,7 +2,7 @@ Dear all
 
 Several of us postdocs are finding that we increasingly need to use GLMMs and other types of mixed models in our work, so we have decided to set up a weekly discussion group to learn about these techniques together. We'd like to throw this open to everyone in the School of Biological Sciences, from postgrads to professors, so if you use mixed models in your work or think that you might need to -- or are just some kind of statistical pervert -- then please do join us. The more the merrier!
 
-These meetings will initially be focused around the user manual for MLwiN -- a free program developed by Bristol's Centre for Multilevel Modelling (www.bristol.ac.uk/cmm) specifically to deal with these kinds of more complex analyses (though targeted primarily at social scientists). However, since most of us are more familiar with R, we will also be trying to reproduce the exercises in R packages such as lme4 -- which should be a good way of checking that we've understood what we're doing.
+These meetings will initially be focused around the user manual for [MLwiN](http://www.bristol.ac.uk/cmm/software/mlwin/) -- a free program developed by Bristol's Centre for Multilevel Modelling (www.bristol.ac.uk/cmm) specifically to deal with these kinds of more complex analyses (though targeted primarily at social scientists). However, since most of us are more familiar with R, we will also be trying to reproduce the exercises in R packages such as lme4 -- which should be a good way of checking that we've understood what we're doing.
 
 We will meet each week on Tuesday, 1-2pm
 
