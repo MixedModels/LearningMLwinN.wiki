@@ -2,6 +2,7 @@
 
 [Time's code](https://github.com/MixedModels/LearningMLwinN/blob/master/chap2.R) for this chapter
 
+## Locations of MLwiN parameters in R output
 ![](https://github.com/MixedModels/LearningMLwinN/blob/master/ScreenShots/chapter2.png)
 
 ## Email followup to the discussion:
