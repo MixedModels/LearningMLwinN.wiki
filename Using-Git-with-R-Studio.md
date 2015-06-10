@@ -1,0 +1,1 @@
+See [here](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN) for instructions on using Git within R Studio. 
