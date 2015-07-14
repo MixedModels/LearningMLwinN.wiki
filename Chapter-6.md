@@ -1,5 +1,5 @@
 ## R scripts
-[Heath's code]https://github.com/MixedModels/LearningMLwinN/blob/master/Chapter6_hob.R) for this chapter
+[Heath's code](https://github.com/MixedModels/LearningMLwinN/blob/master/Chapter6_hob.R) for this chapter
 
 ## Calculating Confidence Bands for relationship between Hi-Low Diff and standlrt
 
