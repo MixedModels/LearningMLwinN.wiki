@@ -1,5 +1,5 @@
 _Meetings will take place on Tuesdays at 13:00 in Flyby 1 on the LG floor_
-
+* 4 August: Chapter 7 (led by Josephine)
 * 14 July: Chapters 5 & 6 (led by Heath)
 * 23 June: Chapter 4 (led by Christos)
 * 9 June: Chapters 1-3 (led by Tim)
