@@ -1,1 +1,1 @@
-https://github.com/MixedModels/LearningMLwinN/blob/master/R2MLwiN-demoCh7
+[Josephine's code](https://github.com/MixedModels/LearningMLwinN/blob/master/R2MLwiN-demoCh7)
