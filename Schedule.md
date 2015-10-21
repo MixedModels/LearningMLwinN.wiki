@@ -1,4 +1,5 @@
 _Meetings will take place on Tuesdays at 13:00 in Flyby 1 on the LG floor_
+* 27 October: Fox data analysis (led by Jo)
 * 13 October: Review (module 5 of [LEMMA](http://www.bristol.ac.uk/cmm/learning/online-course/index.html)) (led by Josephine)
 * 29 September: Organisational Meeting
 * 15 September: Data Manipulation Using Command Chaining (led by Heath)
