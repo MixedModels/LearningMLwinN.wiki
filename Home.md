@@ -15,3 +15,5 @@ If you want to join in, you need to:
 5. Turn up at the meeting on Tuesday lunchtime, where we will discuss any problems that have arisen.
 
 To make life easy, I have converted the tutorial dataset into a [tab-delimited text file](https://github.com/MixedModels/LearningMLwinN/blob/master/tutorial.txt) that can be easily read into R
+
+Just because I find it to be almost impossible to find, [here](https://docs.google.com/a/bristol.ac.uk/forms/d/1SmUD1hRrfCOYVe-qXrlYnj8HfLJeObnk0uTh8Ucdcdg/viewform) is the link to the room booking form in case any changes are needed
