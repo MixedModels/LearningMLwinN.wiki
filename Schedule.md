@@ -1,5 +1,5 @@
 _Meetings will take place on Tuesdays at 13:00 in Flyby 1 on the LG floor_
-
+* 8 December: Poisson and negative binomial distributions (led by Kath)
 * 10 November: Chapter 9 (led by ~~Jo~~ Heath) **Special Time: 14:00**
 * 27 October: Fox data analysis (led by Jo)
 * 13 October: Review (module 5 of [LEMMA](http://www.bristol.ac.uk/cmm/learning/online-course/index.html)) (led by Josephine)
